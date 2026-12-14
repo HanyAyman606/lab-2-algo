@@ -1,169 +1,3407 @@
 %PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/Producer (pypdf)
+/Title (Assignment 2 Full Report \055 Weighted Activity Selection and Huffman Compression)
+/Author (Hany Ayman Mahmoud)
+/Subject (CSE321 Assignment 2)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 8
+/Kids [ 4 0 R 9 0 R 11 0 R 16 0 R 19 0 R 22 0 R 25 0 R 28 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
-/Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2534
 >>
+stream
+Gau`UBl=qN')h6*;-sO3B-aA-GC,D^cJb0BB!G)^@"98/!D9)^T(J`@,ISBbj7e\\53,h$&RdUn/9R/X.TX6_H=T!<pu2)D4=,;0Ti\^n\4r/5EL43mq2O6,0)iFiU#Xgg9.]`*-bsBUEZWZ,?S7^9%i6+/%L]ts%`l&Ga!3gCPWY9gQNp:c/tr.MUF!]BW/6HCk(K$6fu..Ii=7\hQ5>96'e?\B)bW7EG/tZTGC>pUFSYY0]jl+%dnNubX"9N=75k+"IMLP%DRQOckjMuOk4Jd/D9(X:jB>VAq3*-i.c!Gq4CGlBKt@][`(CXaXS<'nFA!ff;rE#H#qQQn.[O;#Kfp*e0.R<b3U2_kfoSXoddZPQL1/4HG,QC$\[.JSh:>.aTB%=PWZ<U]\&7%,j!;ZKj>(3OVl0n2fC<dmH]s:s>K.tGCdINc16:uPh'B&6LoYZ%mW80J>V'D(cfr?ZkFB;*'6\KC:#(T",(<8$bBUFtj8r@^n^k;)d_/="^?6A-e[+UXqR'W^eL'/8l)'OJ"\+tuchfXKm"%5l_]F/LG(Lf*h1X5hj0jd&JOU&dG$#QM]Th-qr2V@O&-GSkj93Er%VJXW#BqC#^:'<MeYdGqqlL_OF'E:4/C_tRRA5b0X9"PPj-AcLRZ_9.[AHZ\Y6pDhEOMSNS6]k8%C"-H(iYA]9d8-"Ori>EM)JsW(UF?3Nu$JD!+>1X0*b[>4F8Jp;\u_InK=L3bR5'&/?T=WChXb7Z5c`3c'*II%*ll!D'c1:VR&D$M"5Yoa0JX78l7p&UI`M-ee42GWoF."=GTR+EZ%U&]b/-Bed1Ch,V=+]2%$Y@S2"nY-"^6`O\(^#.&ic[eii'M/#E'#1X&648s)_U.Q`Xpc`rjc$7[j5MgU8J+/53N&P=b"-aHXunjgc$5A")ld]oDK/^5OVH%+s=`$4(J/80kAgN0-5R:kt>j/QfU,Mh$/l%jFEF3d0'$8(n^aS#&)'6&&eV4H;8MXI<AP8@LPmCZ/eK2pXEh-P9qM_i+BoK[gnY@MfXbk?dR>9&>Qr!r6=g/JY&7'C8NbDH_6(IsAjH%)gi`(Iml?V*:_4Di83e^f5"=o^VMGE>&SNcQ+]YKGQm<JW1Yf2T_g*76=_:c4>fU6r-,=b6I3Z`&.i+m17.H!uS"NA>?c(@BVO#pdn_VO&/H3U4l]C,@=iBo\p`#,bN-P*hc+<H/`PIBHYiitn-*$>,SP@5==qUOGCrqDSb'?%IZ)j0)?^<)XC4n\lFj's3T3\K_Wd<0cX0VO*=d*<*ia2qe,*GW>&ghge)E=74r$*qdnuFe@Y>DN+oqG3&O/k9:HJb<Ou1pImILj+#&fP`;Lj:4gj'o\)2Cn,qd?DSdoVACZ-O('YP\]P]^nj+mP3m6:<SEb$XL_V]A0pc<`H=b"?(57a?HSE>?4>%QF^%K3A'7%)oU@)UcED%1+fk3NbXHgP3;5IZ9VUCIM$F$&UP$p"9:mVme%rS.fJ[1`\*V[_o43eKWaAJpe`)Tt*oq_jsaI$!2\05V)Q5L+a`+#nWs)od/cmq9NN<,>K7<*#I[C=]C]Qdt=o(5`6aeeTcNpg0VG1e^[GZ,!?6=J2L`,KEs?#VfUtVZeMK2f,^lQ`F@:'_g[qb%\T8oc\n7\uKa<fFBuC=jK]C2:eV`0i%&!Wk<qF<pECl--Sk_<-\pO"nJN,Et(2:>qh,?ZYqmJ._<>C+#+*1*nIX=_+[$na@Bt"F95Hb*IJf\MXpfjEYXH3,-R\i:LiL.+L968d5*)D43\[a5Hg!_264%dJ9gr&l2YM;W(oY>#:OI#FEnfAW:QkF*Bd45"j-<DjIuW5;b.e!J^H'\J5f))N_T$LAZhcPoJ3"EJ^lW3:I+L"E$6P8-3JP/&X9\PYd@DeW2)K5+Po.gJ&IsL"Kc1j`O%<,pCJO',;k^9o\<1?q!sh@WGU(:F,2qWP1A2_]AcIZ!TB97)T")X-NjgZiT(Z4+.[Mjfmcs]EXLKDGhJ5Ys#mCSjS>WbM793Ad-tlg/_K+@+oe+'a+l<XcGrKE^OX>ra`Mo7B@Erf,Q@VU@C$X;7D<H%B@P`_417aGl&&juePF*oD>mdfn^I#Khei3p3d#!+#3iP\\Pj1-&KUA[o]g)fb#4.h]1[PQ.Flsc_!L^b8YgG^o6F6F,O4X.POk^ZL!nX;F?90e:-1d"H"j#X5mS"+]:LH.NNS@q7TSYCXVn(79_)':-Xsa7Z(;Ii1V^JM`;CJMlba@Ad88*2"ZTkPFKMd/.0uY_Pg-n_:0Rk]K5B#a_&VIW0Zan@C?>8gdZe[Z<A3B&P1cR/Vk=6H-h&l1LF[gC?D]@7'DXU1Op?*`_6CJ"5CHVb4j'bq]S+Ucf/&BBkZ],a[m':6*+^mJq(;WheEZaB7o'soCTm,T<bKq#n=;2Ak/(do]L!E'!BOM[@[HK,O='r/L1TN2s1Pou&*j.nR82j5bb\JG:o.&jjc3*`h98Z3gFe&0H!V:r"^p^7%N)<5/.8-g?UG)6TYu412jKg/0*`.Z!lgT.>[QSk'[amL!BC$@7f~>
+endstream
 endobj
 6 0 obj
 <<
-/Contents 15 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/F1 7 0 R
+/F2 8 0 R
 >>
 endobj
 7 0 obj
 <<
-/Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Contents 17 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Contents 18 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 12 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Contents 10 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 10 0 obj
 <<
-/PageMode /UseNone /Pages 12 0 R /Type /Catalog
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2579
 >>
+stream
+Gatm=>BAOW(4Q"]30.fEL'_0SEjL0bdsAVfc*g2+dtdVA%ST2%@U<#cN2+\tpjN36MK17N:)-Q@Ogpp6F8=+*+ANu,\G_t`7,QnKeMS`Be'4&#a?mK6R=;fZq#,dj60+peZ"/E81&e$nk6\j%`s%CbiM*%p?qHUX0nhfLGe-GFUaY:TjDhDN=3u_\?:p01&<lfC=HIbnl4XQCJ-V/IGu9b"e?$jqhJ5/EnIl[kMf:s@--b:opbD7u?.*MjeZ(*1eWN`.Vk6AbV:XI"<:j4mbIYmedLSJ.V4mVmh0c#fDiO+_!$8I8QmV\3IMFA)ra`u0fOS6Mp,^0tc[sg0Yba(BQ[1VI1&UV%KNMV'q4e%;'H.9Zf08`WfE:;e5p3FHaW0P>SP.+:VR3?R9qodEe'tEfPdE",LHV3"ega3n][ManW<XsN`n9FW0lm&C;ESEFdu..64sD%e331cX>1,KKB,":5oVPG:WN*'lO=it!:bGp;-,tj''ZSe&CT3F?Qd)%(/?_"7.b,W8`L3[(]2hpPDU4%h]":jSF'=/;Rk8JlCsE;qLVqEA_JC[n]r&@j[^<+T]5]8`X0O8?6)rJHSWg5DCK56ZBu7_Yb\O2WWa!ngh+/bh(,BZ:IOVR'I8]GJg1E$_gN8id_4EUW_Fn$RMXr@)cB">g@=fJT;Ks'FLIdc=r"^6@T4+=X9P-SJS&<ZfOXpQCkou'L84d;U$I`E`_Ok#=[rE+2`P*\0^Kfi&9=Ou-ki''c)6m[.'lgmojr&<p%m%-9EZm=_!=m=k1V6\AUasRpU%L]QE.>]e"KD:K@c#]JA"mq`\&3*]"BcJQ/>lT2UspeOZ>s=H;9(kX:ZD3A,qkM+=a34$5Kg?J`>q^U>6)t!;H6>mY?^eR*,'@^+3^+[M]8Qh99\kd5@cuP[8\o2e`WG?e5XrJas<V#F&f?^]IaR8A#3GPVOt%DL5;[B(ql7XObS/nF!m;$4frHh16<:Nq-@DQm_)&j':fa^kAlFlX6F&p>,aG)PF#Hj6mD\-]gl<BaOW*Kr#'b&lE13@=kJD`iJo,6Eu=b;-rb'nhVb/P&1]uSc$5ma>MmUr_o\=F.X2-RaO[bbQ,Q^>Od#,WJehtuA$-*3o=<j>)]pgW>k5^_FFC/VJeqJ#K+>HaQkq*K6*pl9NI%@q1V9]'L!m(0F^6r.Z2Rj19PUu`3=&V^2RgEhCHEX#`b\@ngHO3OXqYU"Fp[Z#)S9GX>iF^j33-[,\5SZ+[Km5f+9\2]NNlGc6]nH&2^i\nV2(Tr!R=Y5J[htAq4I]8&&4:Pqd[?6cC\*TKrRmi?g'mBl(`^^M4fJ>)VLP6[*DG+:=hqd%^(G\?m"F!hMaAOD3F*HfNcQ]1aX)+2<9R"Npa^00&qg03N5E'<;k^i1E"9V;eH"FrdR%&X96ME#J*b"WipbXaE2!Q1E#cW?@.#t-^,$XAgk]A&<F^?Gf=1r:W!1b`+/jD_Z36EA,oDCJG\+^g#t.Sm.>OHLh+?&baWWUc=>4cd','_XN8eUa)MuU%,5th#M<l(1$br]4N\NqcfEgO4>2ZgBdDRS1Z0fJL$,/_MS=i0`I#e<H$j)ufR%qm1V60V8\534-9\[s5H+I;(hLRYY9SC4XN(hR;$`ChTOn'0,#HDS;%f:;FuCuI_\U%_ZCs?2JP1&gLBO^t.J)p4:eb#]E:.f4p01>c8oZM$&Mf`c-'YV8`O$p*]/=3Yj(6O\>s8=,FgkVU9VHZWeRN^P23"[ml"XM19A5f6ZD,M_L"H'66\&K:P58:KMo.=c3E+@M'qN_1Sm^Zd8Uh,sl=p'd0F:\Qn[MPjWF!/&=I<:$]gT)l.B$<rkGsU^.pBSB-k7a)rKP>r[=-nFB@PoZ,g-pPoTjjrBtOdL(&`/7/*[jL\)5DDKsrK+GZ@W@&nIXM"c4OMp:pckZK1X,EoV7h&\%!lmI+*,loV5_m9RL!]FbApc4G9g844W5b!hKrGcJs`PACT2+bM`AEi1>N#I%Nsh-[V`V>5IIh"`T-UP%jceeJ#u%8h>Fi/`%BUM+^iVRt8%iKKfd=tk&2)8NiP0@5?0C3>c;T*mm_>sGpl,1/5VH\-goV88-[pYS%9.%pQo:\FI/?f(1`Z5o.N`4fO5"d3$=Tp[cW!f6ZQjP+^b.4)DU:*\Y[W<^N=hI_cQ:5A4pOatLLU\8sMN;*%*GH+a`2s'6%A6#im'^Q&!,?]CAMhe"t]VY)7_sScTl$MXSdlHZ>h:tYETcrbSKn5UTD@@96h)cWho0KY^/UcU>\=YI(k]6U4^PLIS9"Ub/Saj6TkGEpfcMVrApWZ4'oBe)rL\&SN('U"VY3diY/1TGsnW"N[1LY1ZUd3c&.fe!e\0cCNL5r[WhOU^EY>RO"6B3=MN4S$Y]k^m#kdI"\b2(PXh_k$HYT;M7D,#<B&%n*s,DT"f]QKah[)XSs<K$R#P0frO&$e4SDEV*H;_O^69p+[f^YklaPN\.KR7B<:]9=b?RJkRQru:n>c3]#EpGJ[I!GC,/3@ABU/,-eNE,aJf0)ClV;i9.OeNt#iJBkruW'mo@Ydq;D];s\o[0\a0GQ.H!1WI,Kk+IVs!F'XGaT~>
+endstream
 endobj
 11 0 obj
 <<
-/Author (Hany Ayman Mahmoud) /CreationDate (D:20261214213511+02'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261214213511+02'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (Huffman implementation design, workflow, and n=1..10 analysis) /Title (Assignment 2 - Full Huffman Analysis) /Trapped /False
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 13 0 R
+/F1-0 14 0 R
+/F2 15 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
 >>
 endobj
 12 0 obj
 <<
-/Count 6 /Kids [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R ] /Type /Pages
+/Length 7698
 >>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .866667 .894118 RG
+.5 w
+n 53.85827 42.51969 m 541.4173 42.51969 l S
+BT /F1 7.5 Tf 9 TL ET
+.380392 .443137 .505882 rg
+BT 1 0 0 1 53.85827 28.34646 Tm (CSE321 - Assignment 2 | Hany Ayman Mahmoud | 23010940) Tj T* ET
+BT 1 0 0 1 517.6498 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 59.85827 760.5354 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 5 Tm /F2 25 Tf 30 TL (Huffman Compression Analysis) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 739.5354 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (Assignment 2 - CSE321 | Hany Ayman Mahmoud | Academic ID 23010940) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 723.5354 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL (Implementation decisions, file format, program flow, measurements, and comparison with 7-Zip) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 701.6929 cm
+Q
+q
+1 0 0 1 59.85827 676.6929 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Executive summary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 615.6929 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (This report studies the submitted pure Huffman codec on the extracted 496,612,972-byte genetic sequence and the) Tj T* (726,100-byte lecture PDF. It compares n-byte symbols for every n from 1 through 10. Compression ratio is archive size) Tj T* (divided by input size, expressed as a percentage; a value below 100% means the archive is smaller, while a value) Tj T* (above 100% means it grew.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.52756 547 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 3 cm
+q
+.909804 .945098 .964706 rg
+n 0 56.69291 150.2362 -56.69291 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 33.51969 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL 26.28311 0 Td (n=5 | 34.31%) Tj T* -26.28311 0 Td ET
+Q
+Q
+q
+1 0 0 1 4 9.673228 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 1.5 Tm /F1 7.5 Tf 9 TL 20.05436 0 Td (Best Huffman ratio: genetic file) Tj T* -20.05436 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.5 w
+n 0 56.69291 m 150.2362 56.69291 l S
+n 0 0 m 150.2362 0 l S
+n 0 0 m 0 56.69291 l S
+n 150.2362 0 m 150.2362 56.69291 l S
+Q
+Q
+Q
+q
+1 0 0 1 158.7402 3 cm
+q
+.909804 .945098 .964706 rg
+n 0 56.69291 150.2362 -56.69291 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 33.51969 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL 22.11311 0 Td (n=10 | 89.06%) Tj T* -22.11311 0 Td ET
+Q
+Q
+q
+1 0 0 1 4 9.673228 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 1.5 Tm /F1 7.5 Tf 9 TL 18.18311 0 Td (Best Huffman ratio: lecture PDF) Tj T* -18.18311 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.5 w
+n 0 56.69291 m 150.2362 56.69291 l S
+n 0 0 m 150.2362 0 l S
+n 0 0 m 0 56.69291 l S
+n 150.2362 0 m 150.2362 56.69291 l S
+Q
+Q
+Q
+q
+1 0 0 1 317.4803 3 cm
+q
+.909804 .945098 .964706 rg
+n 0 56.69291 150.2362 -56.69291 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 4 33.51969 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 3 Tm /F2 15 Tf 18 TL 13.99811 0 Td (22.10% / 70.05%) Tj T* -13.99811 0 Td ET
+Q
+Q
+q
+1 0 0 1 4 9.673228 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 1.5 Tm /F1 7.5 Tf 9 TL 27.56186 0 Td (7-Zip ratios: genetic / PDF) Tj T* -27.56186 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.5 w
+n 0 56.69291 m 150.2362 56.69291 l S
+n 0 0 m 150.2362 0 l S
+n 0 0 m 0 56.69291 l S
+n 150.2362 0 m 150.2362 56.69291 l S
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 532.8268 cm
+Q
+q
+1 0 0 1 59.85827 509.8268 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Core terms) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 330.4268 cm
+q
+.090196 .196078 .301961 rg
+n 0 174.4 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 157.2 487.5591 -26.4 re f*
+.956863 .964706 .972549 rg
+n 0 130.8 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 113.6 487.5591 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 96.4 487.5591 -26.4 re f*
+1 1 1 rg
+n 0 70 487.5591 -26.4 re f*
+.956863 .964706 .972549 rg
+n 0 43.6 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 26.4 487.5591 -26.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 161.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Term) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.5512 161.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Meaning in this assignment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 139.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (n-byte symbol) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.5512 134.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (A consecutive group of n input bytes treated as one Huffman alphabet symbol. n=1 means individual bytes; n=5) Tj T* (means five-byte groups.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 117.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Frequency) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.5512 117.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (How many times one exact symbol occurs in the input. Frequencies build the Huffman tree.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 100.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Codeword) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.5512 100.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (A variable-length bit string assigned to a symbol; frequent symbols usually receive shorter codewords.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 78.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Canonical Huffman) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.5512 74 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (A reproducible way to assign bit patterns using only the code lengths and symbol order, rather than storing tree) Tj T* (edges.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 52.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Dictionary / header) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.5512 47.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (The information needed to map decoded Huffman codewords back to n-byte symbols, plus input size and the final) Tj T* (tail.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 30.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Raw tail) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.5512 30.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (The final input bytes that do not complete an n-byte group. They are stored literally so no source bytes are lost.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 8.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Prefix dictionary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115.5512 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (A compact representation of dictionary entries that reuses common starting bytes between adjacent symbols. It) Tj T* (changes header storage, not the Huffman payload.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 174.4 m 487.5591 174.4 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 174.4 l S
+n 487.5591 0 m 487.5591 174.4 l S
+n 0 157.2 m 487.5591 157.2 l S
+n 0 130.8 m 487.5591 130.8 l S
+n 0 113.6 m 487.5591 113.6 l S
+n 0 96.4 m 487.5591 96.4 l S
+n 0 70 m 487.5591 70 l S
+n 0 43.6 m 487.5591 43.6 l S
+n 0 26.4 m 487.5591 26.4 l S
+n 110.5512 0 m 110.5512 174.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 319.0882 cm
+Q
+q
+1 0 0 1 59.85827 287.0882 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (This implementation does not use a hybrid data codec. It always Huffman-encodes complete n-byte symbols; dictionary) Tj T* (prefix coding is only a way to reduce header overhead.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 56 re
+f*
+0.835294 0.866667 0.894118 RG
+0.5 w
+n
+53.85827 42.51969 m
+541.4173 42.51969 l
+S
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.380392 0.443137 0.505882 rg
+BT
+1 0 0 1 53.85827 28.34646 Tm
+(CSE321 \055 Assignment 2 \174 Hany Ayman Mahmoud \174 23010940) Tj
+T*
+ET
+BT
+1 0 0 1 517.6498 28.34646 Tm
+(Page 3) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 13 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2427
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
-stream
-Gb!;e99\*g'#)\qkY%pf;];$Jn.jOr-=_DiXea+EFik.;+c0Mh'G)6eWVlO.J8]"pd3QlNG$,H7#.j?tf8X[8JqniTqb.?I+.)K^*<jSn\HXO>JE9SrG'W]6%>hU@@K@_]n5"ktZ(Nq*:]IsK54!2[n2Z@'LkQrgnS&u]:k12I&N&S/],X#lFBV#$LhbpE#N:fc@g5=,:-!(Y4[4f@k`),u4%ff1/0\=%,(O5*[h#+gE^o!tmcupgP_CRr0_bb,bOPZ-LI.<rZeQ<rPN#6T4mL#'q\Lfu_")iQH`DUN,S4rP=7B()'[Xs\?P&E09&/)6"s3<F0+^baR2:4[B-@!.Kb4l6+6h1-4RfJ-=76t[LBmQ)+Lgg/p"J-u:_c'oE*H<KpSH(EF]QiTGhNcO:G'*_=q=#:#nk$h$/dA&@<r/!egJ8H:LpJ_/:e=MSc\bQ\Vsn?g^h@V=4UPh/7tkR1(.F%J9@/.=BE(qAcXu!D6tj%SQG[l'M?r9G108aQ74)8]@9uC9C+I@L%+N^Cj3]j4A(3m`HEV)$3Xck#[GXed;su\G,pS6XhOb6P/_$n$L4K:UcpnZ?U4RhH7EA7JS#[9qe^<gJ(DnlUn)\_C0tkb)RS3ug-BMD1fH9!XgM_?AB(P^FpKPh6r#4R"X'=97X[-t-<<US_'5Og&Vo^jFYF.\W`00/<3+mp<@5k6"6]<']+%oITUsb-k:/2ebJuR1#^e=sgX)+h*Np!mWlf,CG#45l+/":pXpWsNg$5TjClpkk(1l24#B4TZ-X-gnpA:dOboX2*m9UeU.sHtmUC5k=Ru[Xa-c/XC`):QL?K9M0bSp^9KiCEVhKP9'AIDPB"4bqUb]BTsYhrWYG1-Z7E`JggA9qiqUXbs+F1T[a5JT)q[f6!U8F,,(i34BLO$;_I6Xh^/4O!]-nF7<D#9rdA]1-LU=%d.1anH)$!@EW]'maHirT,L4E8DTJ0+&.PKSE-lGUDCl/0HM'e;c1\\1RaJ@rC:XE;EiNfA0]o:Zr+@8J#p^U6fF;9)LkVVC*ATM!#-eF;FhRC,:NtA)%Rso51';XdmY*=SZ>%pZ7!JH/bW/FOTa)*lt06IPU35?@0`@'=h%7rc3Z=ock(VbVe9;Y8EsTat$Hg#=L<:JdJ\o6N8mIBLM';l;&"-OsC8WkL7.J??%OJ"QK08o87Q$a3ig5b95%#YHXP4kT?3M(]26O(-VjXl;O"LJ6GRqA$UD<A(>tL2ohq.Fq&#HcP_RA&=kB<ODKQ"X/dWXOUK$h!P..c5nrfE>i:VMJLdfC.\re9]""E[kM.:ke9dX:(*4CJQ;0j3,Th5ZLU"`Xg/FK9#<CZON,j/@MGB2Mm8!Mf,$;>M+s(?j3RK,kONG>fEmJETK@q"eVTfg.hI!QqS2>#i3]h&o`Tb91Dc9osq/'73-nL"B+//Xi@7aR*H6YFFEe@hXn,''SD^bAu/'P*M@#9eAW\&p[*q2!4dJ5L/05<&jR!.+]rN(7Y@&$iW75%P4/M^,f^;h:hXS^"PK0@']W\q3oD7OQo_pVg@C"d%2.`WT#k.@a#.FVEp!"4Io=ta1Ed)`k*i\cbl6ZM#+XANKZ"Bi/*RF3.#?sRpbYi"]RdlQ;JN^-rGl$I6#$@@>3Z9krAWit%eG/ut7,`Ss2ri$ZZ!kkG=dp+b5meXd$I.W7VMjW[5M4P71b3gdN?3&X.FP^LhW&)!,eQo?#NS2/uZ[K<k@G6G`o$LFh2ms:3`]i"jAVMPAWKDZ*!E3!m>[tCbhHajIRbRe2-!V9man61MXNE*15j1?)4H/7B0K^<1>4$Es2G&X"_Hn9'Ae%%\kY<%LUpON4A?-@5Z7N=!6&U-XXsA=flI>Oo=;G`c8[Ci0eu!IoZ%O)@>brB^(13^,anfr8q^+u&c'Qob/C([rU4(?4/7'7IB/!Z'Li"g!m"J'2<8)B!O?7e4=4tXY]oXH\XCUld.lG)Q=hlY.lH*U1Ij'L0ZBW8kE,0!MT>R"&.hY(g4]l:AK6fD?bC6ql6YItZUki+&hL"A,=E&Tag_iEYk8lltF^f'A\E=b#gSKJT:;tOK-`UD!b2lW?c2i3m4Rc4KFnQQuJZ]fnoU:P_Z*WVQ9a@[>Y)DhG*t8:!Xg9'_XdU/Xj2@[t5q]RM;;MA0L]1U/X8p[%17@3.HRUsO1r8O/=eH-pk7G1$$g5=i8[ah<]TVMX:3aL6idE'%<r9j<Vm\7U^!\TVgd4_(-UK0sCHI:8Y^8)5]=)*.ls:+<XrE`<],1FM/,:Qfm^XDJB3'`H7`<]C@_*gH>*=k<;X1Z#F7!H:0Q-VqO2u$/4PO27l4FnKlNJmgEHq'B4ZiM4Nlk[T,F+@f=9WLO/"NMu8gE*&GBZ8(F$0$YSnWCN9]8f2VN6#jIJlQUhX9+-`JL`bW7s++p1Gi:Qj3.Ra78FlC&@LhbAd'&%bp4_~>endstream
 endobj
 14 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2764
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
-stream
-Gatm==``=e&q8H9kdQgU&qp.<.pHS3m5Ws9P=XEM_`F8*!^gEJ@"?H$P.7na52CjDTI`uK7*D;aR%o$)q"fLC2Z>\u1G&XahS@)8#94OtQJhP(%lZ_iqjWd6:9<(Ugr'FJ%e3nZIhU^Z@^u:6`!YH%6pfg7E=f_opoY>k8XMaLJaZ^T'7$'["^I\l<$L+RA<NO=ji+Zp\7#-HkBKN@Y_+oY6*4gQdrRQJEF[2`6U-6n&l.=i^\:t<cJac6@O4Z")fXd9n<(gM]NLRp_BmCKWm1%,le.;hq"?5Jq#WM4&FCnI-aH''M73fhbZ5_=ac9_)-KCDfk:$c.:0ukR/4jAq@cO#q_@J_c_=D:'4M$U`5#Jibi.@/S4C!pMEr)r]3)jY3V"c$I6m[E+$o1TPK/Bc"b4QN7:NPU-;iVh^Yu/@j$(CjVJGlYgEh\R=#7Nspa3[Q+6!(0\3@q3Tj%@3]<G`2&(TcR5/4IDJ);OEM(XdnLbr&7^9Luu!T@b1]S&QBu=^*^ZZh,#eC&sm[gfM9LWr)GNC:r:MJ#FlW95p<YJ$_NcWO+-PVqH>=,fd51Y*KLXn_1)@fIiMdEBFD,Tds6P1.0W#a`PuiU9J7Nbtb_/ju<rfdO/%h-A*G"6glPAH(u]L,Il)+m^a(#iju:g((3uq7a+_9i4)fCa.+FB9,oGb5=Q"h&p+:6A+UekeMh_,r=&!9EpG+)=\3fh.gc0q7S685#(A>q$u"m;V]4V]:JpUt/"Wj6I2pP,&C7mP(iPs/TDr;jJ@rWJT5F*l2VLX,S[B;^[>fIA,J&o8a$X=:=89ke[W>X2?tBpu70'a>6)PgGmk-ZIgM'oKfa+rNr";=t;bLHc[UXCZ#IbZS4mmh_,eOH*9*>jm$R3ZNMf"9!I<9tqKYgL(#kSit=P=oO]LM6ciXVSsT^$oXUoJ:s[K4KB>(@Q,Ktr?A8DnpDLm%4X*V>c<3Xhg.8ZJ&sU=-.<*C6u#d*\,I.liYQoq4iAU4/PlX&`s;`rd7p_J2qh_JG/D8i.eABR!Z]MQ&HeQ0-0b)+HQVhKGBB,b\fo"'IK@_;kq>i/E>p,$!RQ0iIWK:dCtP/heL9'7"%/-LYL7LTdlWJW,-&FT&@W.2Ee@T8d[OOqjc%S9m([0p$$D:9D%e$C,9klqI@(aar<W7t'MLT\&;".U^q:&>L#J>0'\cNCg>;"C6>JH,3FC#?2&+AN'MDYXQA;qiG=9T_j]e1B9H_m0%#@B"Y_&q*i1h!@;Yd`Yu9]O-+d^dI+SdNd4!eGfT4icqn0a2H0B@A)i`Q<L<,M<`F$3>0_Hu+M8gaPZ62';QaKb-\V[r^fd-#)T+[QaF[=4,7?,*9tjD\6%J*G%/*UH.k+AK5I6&f2!W\X6HnhMTOG+nDf3M#=>uIAUU5=Ml!PJ3IUF$/JeHN:9iC8)ddlBBTf'gUO.9d//k-qBnuk1VUL4ckJ-PU`N:_b?F`o'/nnc8,f3KTFdZi@C=m?E7]iRtsZ/Ydfd27UbC]tec*?qqe0k.Z&+GjM,6I-nb&kb&&bQZ@>cBgk3`(e/^<bf,\BR@be(?geBVMKLE2dfdChtMuq3*Q:d5<'$1%cJqPBZ0uH)[FPGTn43CIlGZa9!Ycm'-Z!kQiMYfHmnp&DT4O!.D^GLh_0?R'OKCi(i#mfPH8s=W&GmEbpHB_emj&Bl"&2e_n(/03c,pse#'(4:7DLK[&Kn!e)nJ#*H0aXhG?'udU^LZLWSK%m=Qk&hBR3W/T)Xd]A_:[]Ztss(?8dIMdLX-\UL&BX5"MVg:ue953FbJ7@u:-IOLhl\@otg]\+#Y??/e,R=ncJjeQ^AVP&n7)5d`-<]N;BFE]*:LQnjJrE$$jM-c4bfr:4WZY[s5&W,hNlFKDt%D,8Bf5n#AEh\ms_I02:(1![h/lg*V^6CK=;S"+34)gdVi6fU\Q!F:.%Dq"oQXt8HbAh_PnfH!-2:N?fCKO5OdI`G6/Vfin!P&mTW+0+4N<T?^k[@4p(5n9CX7O&W.9Sgb(Y.LQ(+O\&Q68:f1/A6tT2j7ca;G/8_-,^@dF$@_5#P8&K^+hd$&,\)>Z%c6d1KuR$]O&ogOt'6\#*79I7g'M@W68F*?7d*Sn5meC?A(ZL<_UQL^J1ej/8?hO(bP[)oLI5.*k(2l/1Mre8CVmM_r"?6_/K\B],2[L]0F=>uUWY49sME,qtTo78]o*'^f)K[i=ZtFoV@71mXb@Fc*WcB-g0t:f3*?l3lXT<46CUMB6"c4HoX`%j(`\cg1@.e4(baA,tb22'5Q5DiB.k40M!\TJLb05aXkqRq>n!lK2D`9s-)C!UW->hfHY<"eALfLI#F4U\J?[1guFB3u=q;Z`K>MWqF@*n'Hd]MfWs'<D@O.o3bmB5$>HA2r?[?A7h$.1EIm<Xc:__QH?Y6l*EInXkcK;\sjp!#<2?Gk76CIr4'8ffE!Q@#FcGi1MG,+8@4$Fb^,>-S9e5CZ(K[EGW*6uV7&dmRbZuMjuqb6*B',A\'u"6i"D`1JS9!qW.60J7URdt,Z'\t[k5_jkQFnRpOK>LNm?P)$k9Ffn(5^YO@&+E^p--?%qLF(]Z,anSb)a+ndJj`*lU.db;6M9Nl<5tMinQ`6jfP^LGn8*n*^O]\MCiie+NP7lLiNN1h37kr1r6],-=n'e[\3U,)UM[FBV+m#A2m&0584@A.6@[X/NLUSfuiK/?rr,'t8_MhqfRulBi3S;J7t,+K<2A!t#=[$@QYLFUn(FXF@t[[mJ(_.+3F)+#Ws;]+ge5$!aFcM#~>endstream
 endobj
 15 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2830
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
-stream
-GauHMgN)%<&q/A5oV7W`@GD0j.hB'$YBL`EZJnob[e)<XLEp]k!XqIOjcA<JK)l6=&uc7_/P@?DQgQlids\glOGt>Ps%RO.pG7-e_'-jqfod?4nnIe2rAZn9j33Cn^l<cJU(I@%G`@-lM<J;r5I1FFS.u`_<YRsiP^M'iS2cHVVndL-hjJf&B,TNq)(AK8KUCE5Ye8'N@[AY'pDa\V!]u2^Qg,;=E/^ZH'K<<[5P.=3j`Groo:tJ01nf+fPHKdJ(5cAn8fpL,V0C[!'_Ftuo<MZ[U$LBl*W,O6bs'VC4-i#Fi(U9"O/%+(^P\:%Dm\L_?ns9iND@q6BCZ*G=>FE1Cu``MiK$-]aR],$o?Di&nl`i!%k]jsj5G:maS@3G(:;<.%>eO[U/';(SYTh"k<eS#nZX>KpeDJ-[[KMrT2gFh5nHMZpD6Q:5nd$U5c?QN.eB[+!4M5.3\EQ$?-@R%%L'&*#*qo2"R(FS2?a"53fa%W2WgW\?4`*/7:qPpGA"2?d%B$R&l7?!O,$`L4^-r:&+8eo&'[,?F6"G!3!`lqY8]X3aOV2P#1HZ'eeW:]$T]+*Aog&l#@7%^lr[\7jse'a%CGack;Q"6NuHXEXY:)us5i#8^(uUWU8hbO4RPS@fZn8B)tC`*Ye[F^%fF'IFF!c=7$L6;@V^87'@,%LH>(?:S'es2.V*F4/JEt6g/)f]C+UkdW`DtCeG<'MikhF>-sF\q:U7?RkP`RbTt,!fL"&bbZE4cW50]mG#V-%kP@3K9!@rhUkK%Zb(&">eJ$cLP[T@$E-s6X3Z"Wd?q7se*MM]CcaQ8$9=daYO1i`muDb,arNV@^`8L8(NQYiSX"oMqkI5L:Ll(=.0&tkHP[][R\\^$[f\P2H@PJp.r%fmYsVnptHNc,W&#i:V%goQg)W_=[W1m)?Kc5TpD!R>;Hcc_85,!gKX9WC-*lVq^-->B:WZB@Pr7CK$tegoG4V`#hY3B!(\U89SQ.Ueci"f3oJ;"3cO@TA=J=Z7NDm#jrFK_JP_h9bP7;SpsG"#RJ'LMRM+Vm1f&g]jI#+radDU+F_\A64.P*$8#(HqU55lPNJ9K4%BpV@+&(F-mI0Uu-siW=C5i\H(\HN:i]KOX:FG=k$Yj</F:3fK^3`]3<,'*Gs^;Y"EPlU/?'&.**eU\_Hk/'u7mc@YNaM'g24iJHjN_,@V$IbQ^6@8'[qD$_`4X3a%e/4WICI0.ogj+?Bc:PJg9=>aTHV"V88AbrSSM'(/J.A*ua%dJHoAc;JCofT?cukf0->;9Rb3L@)5_Z:/i]%.S&5&0A<to<RlG7[WGE?3&kTe1,%">K'*DQY-:KYuh"i9rce:VlWO7FlVJp*FKbXSM!inUIgLU#PhQc8A6(tPaH)h";@fZq:9*2_$j=*cdHG(N?JL<r=J,k`:)lAQ&jO^5!=bIGKd19^su2R0cCMSH]RR-WM<%GDT5(h4G]'9OMAQUhoT>j4!&Ec)hQ1l7e!B!!.Q!ui);kumV1VQ$@&iG*S+]pYg`T\7gfMpp.eSir#h29(G*9^[@AT\/GA^-"\W[HTO+%t%kZM=.f:+Ll\.k'FWRWfSl'aNrr9:lGj4Wl/3B`TA%/Y@3dOZ$/NOY.no8X/>(Wf8]lHKsK97I9GSXp4*CN?Aj8g2BYAFdrS`"eCoJKXgWC2_Ds/<NU1l,':a+d7(IrO;1:/7<P0$+e3L5g34Soeen'H\>_)fYpuAV:t)-r$lTJ`o=Z>J?u!30bme_$`7q_B\?uN4:=s[*]kcd@%IX`c%![2+5(ZQaLs^Ya0F(a80+0o1pZ)?a#LGaa78F'MQ"!]gq;oF@&Tqfh^=UDD12_on4EYA14E0B8_UY6^edZ_E^UBj1%6>mG.<+Qi5fDqM?K&Nu:7i0$'D.WQPuA9'-j*2dAn_"k^<TP)Iu"^ppOb8M$9K2f4.=[op.BB99K&]p@%0,X3VLqSCVdh.Z'uKPk_7G],.iD)^;"@(KPSlnPqVa4S$f`ocY*S$UEYO"e".]gis0Du4%aoI@lSn_\T>=0n=I_B"Y82U;p.'mPTPqHiWD]%-4nVSQO`Z;N:+$\+pVXO?0haV"01Rn+/Fr,tUHqQfCFJ>]g-oQ^PF`I42aq7+eldr&n(:Yg@]'ITZ/U<?"#0:8eB@B&K%N+RG`mdT^i)I6-HS!@I1eOs3D\t>T5M-,apM?iUuZ>CrEQ@j.XOYt)Br7H5F"t_]hkZ^#u$`CYuY*%Ksd$RY:=rJbj'>AS39p]I>Qp-&b`+m\L;!.-p1Xpn:7sFmBGW.[6NW^9h3C$j-O[X4+Vg"NJ8C;.C$c'5Na:0>5+%h95D'O>&HQ[\GcK0@"oBn,7C>O#iX_Y)-ijGdZ%Vs+MEPp^6T)J`prn2B3Zmi@Sf>,!qBp#>X%h1P!n+1BX(M5HH9)ipYrq#N22>H,q$M_X)c:UkA"s`FLR'ncm$EV">XBa0GmD[hN`t(8$VJ]G#?ara,ASj4[%<QOH#J"'%U%fE]qdA#i=m.lI7PB-u>IHI"I@k*jgbmd012#s#BslSOq>qAg4'f>pHP^5qJ*3-S@sTbKY[e`];&4QmeRU:q06j(14`"M;DJBA,%<k2sW1(n9%9nbBr39m&&f,-\PO,k&f5Cuf1_]OS1,lntHBe$I@-E9^=0LTBN%HX(*-"Lii_tL(GgY/jT(F<ZI_?!W21JtK1:E$`J3Ra`":q@n[8^EV`mbgjNdc3O!&DH/)86fWde=O5E7_2_`.mE;^ZT]`K]%Y'!1Wn\XW_F];f_ql4.-Ag`7R1@TRo8V]7.*6W!`h.QATHB#_1T[3pAcATKA:DJA.,H'Fp=IlY,%\o#qkGrEFC.m(Z*S$8D~>endstream
 endobj
 16 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3427
+/Contents 17 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 13 0 R
+/F1-0 18 0 R
+/F2 15 0 R
 >>
-stream
-Gatm??#SIW(4GYT\1\6"",GtsW<RcaBA;)LB!=)?!;dC:Tu`+nM(Nuu\S29Fj7e_BA1<LK-",1[Q72:m*Zj0bq-aIAJ!g7#f`?K1JiB;=0Fh0n^a,%]oa?/[HM,l?@YNg("Ca7f1&*hnN*5r9VcQ:&rMpp&+BDW_5]WT$Ua+NCP)MqD`9H+o^:ZM$(jlp(U*BjSQAUJ#O]!la#`:*I3L"=R!^!it6fF=:WMP?M*@u[;nkj?1(\#/=Z?<lSo,9Ud&,m=,&+KR,([(:']\+$T(#J#'1)`a\)Qs'mWui=)++P6'ARpPr^W#LQAFGN8Od#3ukh%5Wd3bP4Ep5!I&Oi1?i.'6Y+MqEi7g;hP%cPY[%P2XJE8_(*I*/lH30QOTX33K%dhSt54KYpmWq<J^RO@?m3DVS)Wa:=l7qEabFbYYu9L]_CJ@gh\^Kh(8CbRD(kPIXF(=kE'8^6IKMsZC01Q]k2Qe=FCj"46`hs"A7D0!Yk$5YJG9?m5e1)t0QlEiU<*s!0[_&mZf(%;^m1>-2F;g8C5>NIeOP`kWM.Rf2]_gCh.ZOu.E84C060<i2gA1?=5J/,\gp,Or"'T&'_=oaDd1_arV3$k?f4XGrU;nkSk]aTHj*18SoW#2l5%"]L6fV!P-a6Yoe]4,9)&*asObfY#)QnbqH=&(OO]q_@ZdIGN,Fje-!F<d]d9nVEb9K3Mdf8\(:&RWd,+4[F=KNZ<$?M43U&35`GVdL?&?&J!](rhWXdH]+>&1!UW]`'"2h7cR`$Eb2qp$6T?'4D,UpV%L.T4p%k8t[[HJsr#n>no4XXD&@_Q#^B3nPWl2G)43Y4;TSp+-2so=YMD0fM^13.1AEo\mVK#e$]"l$lOf+PAmR7a>$pI@bB[dL+:(aEh_6sG*MGc*JVi1$4VbZm1OKJV:+C?Fp\\5MA8R'N^A@A+s;qY-o;d6-C1)<!Y#?IM%ScrM#-0b.gU\OcKd8'(:/=D8a;Je)>XbS+jNRL*.8#YPV+2MU!I+s-l4lU$9NZjlUaAN*=ic2;!QmC6KWQE#/an>/t!JJ-HBuh"<%\K-phR#pgAmb_]PEmcu?pD,/lP$8YP)S/YR2);*dUf:jH*5JUj,]9+e_m4s#PaD$GU1WMa,[KGhp!9p?VVY*3EF3#?*Q]!'Xp-o)P"e`5>U!lG+O[hGb5;3JbgQr-L+\=4;*'kK'qa/#.Ib@#i5VaP,Z;<ifPc9b7"$0Ti11Dh6<^tH5O$Btm^fhS?j7r\`c@R`#I;E,s@Vm7%M0Mp_oRV.F4(nflA:<]:kE<ZO+(*2)H[%S4I0L/9fR.)a9KFO2:T+tum-t^\d)89'l*4-Gn0MiI]Shj@W#)HHMRd>1V$tl7WH=FC.iX?#.B`srpWcJq(UE(EWXZ1r!1!>o8l6Y!DQTBbMU(q98[M]M#ib77+k39\^)og0]1L*.b<2U`I\I&BuZ\]9<e7KgGS,aG/Q@*07[M<BsLOpWC$rmM;O(58LAu(lHgp8<D9_alROJ+u^cFBJ$4S]lprAf/568YSjk],L+GM:\cDR]c`\Sjd;L^n=O_5"]!7OrP,hu,mj/+VHLrBc"//,$U/rF18O/,!3!rF18O/+u'UrF18O/[g;#mAX:((#:D2f575=DXJ89laG/Y1A;.SoneDnXYF*k"D^K9,I.4&kE+ZlG@T$c\"<oeO_oi6J"XL=5J`=q'^qXW0)A?LADXB:2kmuF4n8DZVq7K+i22!1!r[l.pE\0-R'8hTZb-3=h4d!/,5eUSp=fMl-E\NF`;)Hr+KciBF]mL\mnS(di#5ahHYA$^^SbuZ2D/J!B*PlA]r/B2G@5qWrmY/i_\?/FnRpFs[!q;B@Em67Uh9.mV2l+:4DEE8Ra%%N%OtNU,qRfK?D:aBZ]8R8.753!^kc\>3q\ikmIah);V7gcFXU1<p8ltA%KYLX4YO%$?>-U8+F</e^r\A*]ZDQ@"lmmL1ALO[,rD+_"KjZ-BbZB4qb;I%f!%F^J/qnM<,).c>s\.f].(1RHShc's#R<_Cq&<]RrO^2ZTNs-j2No`YrbKrrV@/tGMG?1)cq/c[Uq.LYA"km[hFP6d$onHjGm":3c^X:hD3R`\J/P(p>e./apkoY3%L\_Dih(HhUa0[$FWA9D]@D9EL*dOcB7Ad.i(a.9u1QEM5h'LO5I38aD+4V]WDN:s0fF5X1FuCl>5(C,[=S5)mE.E^Rh7R4EG4]bj+_OmmM.D/7pb#+4"o41J6T'Z8h40[VQFQAk69,jE6b1;BuJfeEW-kT!@>7`$O2Wgpp)mq<#Qgb+#t9;n+L'4"0-j8uj#6Y)[,/&?8;[eMAR9@ht)#ktZ&L_IAmpYXYh@2BIGDE-j!qXjY<2Yu$+P3[`,$8WD`8cVSn_%%:J&1H^M,VW20'+5crTnIu<<jkF`o$-fUcJIcYf[DuQkMpdS^65V$<\NZ$_JTR9q.->Ji^`aZS\MWWL^sA0?:SLXs[KUu.1gaP<`<H70Ulbff53%Pc-Q6]ti55u'9XK-+$@2Q6Pt5GR3f`4eg\sH\_NRB78%=Q%2/9G:*#3`uQi=ODSD9sAMnAT^G4FEZ/bHfF88$[o<ogL-.eEg7h0I!uN_L(#"3$i$AW)RM'.W?VinoK]Ac\O>QgAYO02G26BUlT`EL&PZ-,h%J@#U>jaemN1-M7-rhG/(*4mhK+)u0s[mMD(Wl9NXEI''s>1_^W[L+q(SWnU)$;s#;nqWQaVMYKTG\-gdJGD%1947!O"e$sMLZ^1G:(53')gA$Osa.dfbI$mg.`?<T>S';"K6_jMk"D31_d1q&E'W;>sXYQ$M6^=f,+o+lUc(ZRtR%E\OLU85^`M$%kDA#%MBG<ufj6MI@UX'<9'8/i<R%l;4g)bfPS.L%`#^'.Z1qe"[Gu'Z_/&PW>-0rg%QHp2)3RiJcW]*)EYq:jF_u>YeY:_j#GeMGgNH6!t!@Wl0/p2;BiC%!a(uRl*r/>3mAu/mZRVF`>#0UOodGnfDrhI/^7OrP\%K/V=WmE=HoSZgi"jP2=Oh9t;ZlTqGhTD7nK-JuUEuQsR?(Mh]#0h+RD35^C_OMO<#&R27-La;/GhW3<SW-JE1/rU?@VU!&MC\=>JgmVd-Qd<n@dO9(#CmMjr;B]UR]e\&5!/Lh*hdc7D9/2OU![7(A%sURS]epT!;4"]Ge`UCn]jl+)1>Y3hn5u#Og9j[e@V4Dip]7cF*lQ6LYeqKSZY$$n)G>6o?*nY%g@tCXF/\]oGdNVKbS]a>7`7D[;-:6\(49UZG\U\/g$Om7T*3.eVuBe^Qn&#p'krDgh<]G3$5g!efGU)\"Tf0X<$IX/s4'i@1qaKiUWnb9ra6f_oeIWNutf!]RoeL2T'6+Sid"MWQqC_)?RT"^^LY?]'k&!+k[PuQ$V"D25_m7NU?nnnLiqOVn3G\:[:*W'(:^t'4;R:+g71aiI1%ui77i.=u1<Y~>endstream
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
 endobj
 17 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 3227
+/Length 8527
 >>
 stream
-Gatm?=``?+(4Q"]3%ph"3\l;@!5WpNOL<9e:=I3=IE;jK5n[CY<(SR"n(]"7&&:W0,;/\_C$^p(n_nljcG@=`"r.(kpN(HWG^BfO5;HUdDE#?4'#<mai5=s4^K3f2aeJil<qp$X^S?<6%=eA!73pYqV'#rh;Y(G$:*b`s":("h,681kq;*/V?e$PJ^5+I?NBr5p,2tk>5VR`pP"Mi:jBMK_X'=;PE(r`n!X6%<=M4P/6#[%[n>7UsD0dmM#orpL5KE!j]QlKT.JstM%bYQU2n>T?7KIo<[su<_Nu#>8^d=cI8G<-K`ENGMo>Vln8c)+Z[jb9iPE5fcBdoeh7@Skd%iT1*_HsN<##PXW_TRu[=Ch6c_@j0LR-Y:9E",%n`iRRFrAMi_Ed&p>DcYsK2t6)1a'OZV[jdE02LQ+[*1ZC,LJCq_;="F'qni?@I1TeU@I[!:4I*+]kXak)H*U/mGRm76?h4V0H`Sg%Z:2jbP#2R1&#C`?Z5RD-0E2oV8Hu@Ac<%X=X+?V!2:[*WI#gsj-RC'J%cs[<:Ig)5(+!s(]Z.*DI2U]8L_\Z/c#_jZ;^@Mu.fgnn5tDS8$FpS>p,s9)4f<a[)LEM,Vs'@$&?$GOF94`=1oscldR/1Qe1TF9iP#(V0P'8Z5N.^We1%<d4W!.WMfHChE36LO&lm&QD,\btX9l;Tg2=8@N4<U<l(D@:,"sfdr2SZ(/opZ]9/$e7/OaiS%HBQkY^-]b"NfcOYQ%mO39I(di6.kinmWFaN3Ir>H_1c>hQ5j*#n/+Hd.$j-[onOgCE*LH-*>Km;/.N!p(;S(B*V&c`FI@Ho7j*K>_XGi(7[>%#[K[i@>4ou+]:C:b`JPp^lZkRUdm\IL&n.:7HF\e`2lFthQT<b/7ge.S)+^OOO..aoS/1DNLZb<T7AD[ThUSu+WCVRD/u*RpcoJ@g@U+7#'q02dAAijS+0?=8"AEY.8_=0lmtnmJ6WV3_c`KN!@'TC32q>B#L]hU>&el+$E7,s@5oi6DhsNB,3NXg)^9#q$sRu-VFNlmNHAX19ojge(et5\7+;U'S.qhJ+Jn-sb@-;I<I07T(^]F88U>u`7#o?`eY>&[Y%EL;)k*(=7#<)]2&ht5U-C'FQASBIi8+H2O,VE3UGkG;A2*@eXWfpfnWA(HC=4>530Kh'OOD`CA5\]LTTiF!O:>FEW6uVm7-Dh7]`B=KS2"o.`8c5U@aM(%,G#fF@3l3H.<QX@aGh[_5q/>j#X&UKW7%;TfIM$_DJt&+PqumG7m'O:#.m?i*q@a9f1FoEf0j"EQ/805&2#1^*@nf(g<Cou6^?L..1pkq:?`@O75NML4Q8pq*1J8L=u_r"UouJOQ:al,8T->HWYoRD'gT^-@G;S8p<'`PI=Xt0WR$%4^OM:cM\+FL#[2..+3sbHeI?j>,'E[O,20Y'H]N=k)Q_/#?$?[o:6F;%mM<AQD6_i[mM<DRD6_i@mM<DRD6_i7mM<DR9sO-:XO#G.S`EP.]5@u3DK2T$>rRITO18-PY0SpeC/*>=7^1%7/W%`e],WTuHL$<o]_QcT4OTMX\-JI\mLq\k._4:]g5GA4!h"6NFcC&ec;4B.37bLX*I-4"mXQIuDHi:>Sp/OHA@4Gs=PKQ5@3XL([rTXjCDW>Ag;W=-'G)(B_D]a.LGtRS7L4aMc966bh1A_$6Yp#G7SYL&[/6)Z]ALpf^"';(>C(aQc`NV9l'db+VmlK-TtQ=:>;^Q3,+,H5>dS4&M2Oi$Vi#c_.AFWPGmYN@[D[Upr48HqbFO3:M2P;MgmPEV2sLD+1BMV&("*t#Zm1B%m,=Qgo7^35iPXChW&E66]JTj2n'3MLahbcZC5Wpd0/"GCf+:<3*00^mRT.nX4tGI"'3JhDZo%U"Yq3M$mAJLPM>N\a?WctrZ=CsmnIkU2-[>a54BnFY#*`5)WF282AWj2m-P)!ECgY[smGiS0E\(L]8X@Bl_[Qr'.00C_cgns2<LcDPRZ.r8l%0^]L,7sJET1[?^MK:JC7is1=)U>:*+%,m@ZYBY.e<eN<#2^\9oLje3`p,Hi@SRZUtBLHDqD%+D:T^7$/D7nmS(8_Alfkmoaq.Uj-95hqRBpCkCW<%Y\e&7_U33B/@&3g18CqW-VdZrL_u_=SQY]@<U\g*\[mbX!q.)2E<ncL$eWCEFR9K`=tHKUDVu?rm'CpG7Jo#7[ftRKpoDRbgr6=Di6L\qHZqQVV`ik8c8#<m-RRM6-4TE![Ij9HWqVo$HYs@mP1lH9M7G'1q\!bLQt['E?g$S/;j*nBXVVWW\]pS_M")7nVhspJ<Gd$2`%[4i]ZX3;eZ&8SD'#lVohf)3nKH5m\mb3-4-X."F"?]UN7$Z;E_k0E$`[N[GP'6s(k(:r.p0ddg)aKoap7*WL%RW(EEJ>^Xc(`"iNSE.3ug68@PAK2I:I@&:Y_lfZ=/"JTr#pK<4s\rl)L%b$2g)tlBn'9*<\&/Q#Vgo!]lSe@FlML1"q+1.4)lO8T@PRFa/V@jiA6;]gQ"E`!(2RHb+^2l.<`UE9Coh(rHrc-HFc6Hb?HOm-&QR(<XYMnJ")U(<au1njSRC0!!*f$H`*[=g;tXFf6dl,)e/?OUX^cUe5&NJ;b5@_No[)-7SRu\t6.+;b_'=kIFH4UUR8P'KodQks!gHBWs6R3URU8b=;q(D,Gf!VcP-*lQ][-MKid-L[&1X4g2ou>L@.Q^C?_\oNT[VJEYsM%X]A3!>hb:QWl1Y0$Z!WY*]KpL_@oXf,#OeJSlQsXkH#sU3.Qa<$0L=I^-4(9P@(GMEZIM5*9guVdit@8W"19gkNDb`oM<S\]M0F26r\#PfX7>9J]AR18s=D&r_i'.k1"D9g,S$Wt`$8=jkn'a.:(^]$5q==RAhQKD?:p#omR01$k(jm^bJHFeZ!t/GD645?R)oPU-t;nC==b'4pe[FKqV>mcWc^An+'(.S:-4BAgp&/`&MZFogsLh69ksHd)NA&$Uu>NoZ:(UY=\"cVmukcI(QbWcc"s.r$-`J2;mBg>+@k/BkT`5"j$9?OLl!\pZa-M_ht#H6Gc2O4W`2>+(AnI-HSXDG?.BVF0g#G1s-n`467:=]cs]DVA4;HZ62n>N..gD8Mr':5fHXonk&qT["pT=Fqr)L*<sGSJhmRIlj9;)<jnrXB(G'"0-A^QZ4n@g?)Nu($6@rG#$U\&NP#5Yso)/XmSLPh&"qoli;`k8Y&&MqlnnTjg_G?`TZdA#iP"JUKpjZ~>endstream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .866667 .894118 RG
+.5 w
+n 53.85827 42.51969 m 541.4173 42.51969 l S
+BT /F1 7.5 Tf 9 TL ET
+.380392 .443137 .505882 rg
+BT 1 0 0 1 53.85827 28.34646 Tm (CSE321 - Assignment 2 | Hany Ayman Mahmoud | 23010940) Tj T* ET
+BT 1 0 0 1 517.6498 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 59.85827 767.5354 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Code organization and design choices) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 732.5354 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 17 Tm /F1 9 Tf 13 TL (The source folders group related files, while classes remain in Java's default package. The two assignment JARs) Tj T* (expose the required command-line interfaces; the Huffman JAR also bundles fastutil.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 709.5354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Source responsibilities) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 512.9354 cm
+q
+.090196 .196078 .301961 rg
+n 0 191.6 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 174.4 487.5591 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 157.2 487.5591 -26.4 re f*
+1 1 1 rg
+n 0 130.8 487.5591 -44.8 re f*
+.956863 .964706 .972549 rg
+n 0 86 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 68.8 487.5591 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 51.6 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 34.4 487.5591 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 17.2 487.5591 -17.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 178.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (File / class) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 178.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Responsibility) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 161.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Main.java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 161.2 cm
+q
+BT 1 0 0 1 0 2 Tm 9.2 TL /F1 7.2 Tf .14902 .203922 .258824 rg (Parses c and d ; derives assignment-required output names and prints ratio/time.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 139.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (universal_compressor.java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 134.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Runs the compression pipeline, writes a temporary archive, checks the input did not change, then moves the) Tj T* (archive into place.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 29.6 Tm /F1 7.2 Tf 9.2 TL (FrequencyCounter.java,) Tj T* (small_count.java,) Tj T* (packed_count.java,) Tj T* (general_group.java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 99.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Count symbol frequencies using the representation selected for n. freq_table.java holds the resulting counters and) Tj T* (input/tail metadata.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (hufftree.java, huffnode.java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Merge the two least-frequent nodes repeatedly and derive each symbol's Huffman code length.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (canonical_code.java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Sorts symbols by length and byte order, then assigns canonical bit patterns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (FileHeader.java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Writes and reads HUF2 metadata and dictionary; also accepts HUF1 archives.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (BitWriter.java, BitReader.java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Write/read most-significant-bit-first streams with byte buffering and padding.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Decompressor.java) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118.3858 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Rebuilds the canonical decoder, writes decoded groups and the raw tail to the requested output.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 191.6 m 487.5591 191.6 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 191.6 l S
+n 487.5591 0 m 487.5591 191.6 l S
+n 0 174.4 m 487.5591 174.4 l S
+n 0 157.2 m 487.5591 157.2 l S
+n 0 130.8 m 487.5591 130.8 l S
+n 0 86 m 487.5591 86 l S
+n 0 68.8 m 487.5591 68.8 l S
+n 0 51.6 m 487.5591 51.6 l S
+n 0 34.4 m 487.5591 34.4 l S
+n 0 17.2 m 487.5591 17.2 l S
+n 113.3858 0 m 113.3858 191.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 489.9354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Why the counter changes with n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 371.3354 cm
+q
+.090196 .196078 .301961 rg
+n 0 113.6 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 96.4 487.5591 -26.4 re f*
+.956863 .964706 .972549 rg
+n 0 70 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 52.8 487.5591 -26.4 re f*
+.956863 .964706 .972549 rg
+n 0 26.4 487.5591 -26.4 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 100.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (n range) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73.0315 100.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Stored counts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 231.7717 100.4 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Reason and tradeoff) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 78.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (n = 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73.0315 78.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (long[256]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 231.7717 74 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (Every possible byte value has a fixed slot. No hashing or per-symbol map) Tj T* (objects.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 56.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (n = 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73.0315 56.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (long[65,536]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 231.7717 56.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Every possible pair has a direct array slot; about 512 KiB for 64-bit counters.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 35 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (n = 3..8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73.0315 35 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (fastutil Long2LongOpenHashMap) Tj T* ET
+Q
+Q
+q
+1 0 0 1 231.7717 30.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (The n bytes fit in a 64-bit key, while a sparse map avoids allocating a huge) Tj T* (2^\(8n\) array. Primitive keys/values reduce boxing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 8.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (n > 8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 73.0315 8.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (fastutil Object2LongOpenHashMap) Tj T* ET
+Q
+Q
+q
+1 0 0 1 231.7717 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (A byte-array key handles arbitrary group widths. It is general but creates more) Tj T* (objects and has higher memory/GC cost.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 113.6 m 487.5591 113.6 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 113.6 l S
+n 487.5591 0 m 487.5591 113.6 l S
+n 0 96.4 m 487.5591 96.4 l S
+n 0 70 m 487.5591 70 l S
+n 0 52.8 m 487.5591 52.8 l S
+n 0 26.4 m 487.5591 26.4 l S
+n 68.0315 0 m 68.0315 113.6 l S
+n 226.7717 0 m 226.7717 113.6 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 333.8354 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 23.7 Tm /F1 7.8 Tf 10.5 TL (Further choices: counting uses 1 MiB blocks aligned to n so a group never crosses a block boundary. The unfinished suffix is kept as raw) Tj T* (bytes. Tree ties are deterministic \(frequency, then insertion order\); symbol order is byte-lexicographic. Tree traversal is iterative to avoid) Tj T* (recursion-depth failure. Codewords use a long fast path up to 64 bits and BigInteger for longer codes.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 56 re
+f*
+0.835294 0.866667 0.894118 RG
+0.5 w
+n
+53.85827 42.51969 m
+541.4173 42.51969 l
+S
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.380392 0.443137 0.505882 rg
+BT
+1 0 0 1 53.85827 28.34646 Tm
+(CSE321 \055 Assignment 2 \174 Hany Ayman Mahmoud \174 23010940) Tj
+T*
+ET
+BT
+1 0 0 1 517.6498 28.34646 Tm
+(Page 4) Tj
+T*
+ET
+Q
+
+endstream
 endobj
 18 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2546
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 13 0 R
+/F1-0 21 0 R
+/F2 15 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 8390
 >>
 stream
-GauHM962%2'#*[5oOY)a'F><44]_AdB4H9o<`KcRF%H*.c@@+uGq]4f'N=nh[i=qs:bj=HB#Q6XS,q!mkl1D\]#DM'+7=U@'u8Q-]R7bNqlj0'%p90r:[limim/!u#*GO3^sX)"-2<m^S>YlBq[41Up7d9i?tkl%$%tL#GSXpg5nn>Tng)l&/)g(gY9h#=W$^hQYTWUjbQeo<!=r!oj@*eJK>+#_]XN"4ihn=5j"Q3V"d_H&r[I=sbi+O9lDC^pD8D#-_$<j+i6AD;2-c&^e[,LooE1/$=m3PL`?2>ZJTO[&n:\bhQ6%ON=klQ(-S'X3T8ZFKhPMR<4U"]=^*K%jR>6+nL;1AH"W#H0^UG?s6IPAoSI[h-J+s%)j>*/'Xu;A#eOF4`RMnS"i+&=EX\hf0%W(sL2*@@3_o'\cn+u*UqBY6Y%u^h-c5I2<)"*?NHd)*@/4a3S*A#qP"1gq-$j\O"XV=gQNNArlja>PB9k1!*?V=lIc![fBe,?XCi_l>NeZAtLrfU*V>?/`GQ9-cpX7PcP$rm_*opc%drn0nR]9sG2MD=B)5"fZkI:HY8[=lh+5A"4aKB+[f27aED#4q-JFTu2*.rhJe[MnO$c[L-oF2"5IQ$qK<KBc+"gm2!o[?dOP%:<F`>8jqH.RT(Zb>"bR\50kH^[Y\,.4KCOP&m_I@AQT\<-0pZ3;kn`q>&q:f[HOR]o;J[J6(,[NtOHH&XuXP8V-r_XHKga!<pqJ5;/l-qe>9$Yb/q@-r/e&=;H[KLPiCUO2>^8(jdes6%0ZTpi":;LPAOaHd4>dL)k8Z%^c4+>GL@(j1*7BCGb;Vpmf;j*[^LoM2=5QQiF$DXZ[Sd,U,kAiHH^FYpj2n0;1S0`"*KV75+NJ-#\*s/pC>;-]c'(=MV\l>JCNGRcEtfOJSZN4UMt)P*ifBbDYD+!cc5Oa*[eNHN^L.[eF(Q4rsX/C&H>\<cha"Y9Vib&r@+5ElPW`aGrc@SBVJ6GdAM#B2P0]M3bIs%76<RYG]b]j6*`_Ee<&.NQ*LVPOSdc!hQ\CLdp7Ah!Be;_-9GQrC?C$2N<nFnnE?>9e5)9AkC'V@<>c?!3`^XomP&Y'B"!sKjK:20FfHQ#l"0X80?=V8`mJ3mO%H\MU&)AcWYPt5G,C0Ad;YpB5sG*M5dg19J]A4'/8O/#N#2RQH+Sjb#f_F.=W[QrUX,QO36Y5eQGj@?94#CV_N=k%:ZRWSO-4ed>#dVs"T!!M#[L"[/:HGqL9nMWr5r2HU/s-m0oBkGmCOdK;k&+7tnK_AMWPBLI#"'9Es>E0^-Z@ae3u%#5LEeHnQ8qdc$Rp)BYhWq17G>Nb44\di!`*3Mb#TiVUH9P'+T`'8D;@N*hS[KMf[c"lX0_#_R'FqL*rE"/Z]B.5bM8^23-S'\,M3'c#Q02iFG=`]8g`aS+D%5)5-9P.e<R.G6PX[Wk0;[1=bE>H(>4?ujS9"o$)F.%^b/bR;*Z3"dcl+;#LSTcid.Y,2CJW@XCUe^[ca90j<'BpZhSf,\N6e`pU>ROZ@hV&"COE[gR_F"LHkb;ttd@<GUWNEWo"K)s2_Q+FlW.8\2c(_i%.R9d4:8m&V>7@brC>a)s"Rt)Cs.joJ@-81p/1BZ+9?$3m%9Pd?p+V9ilaUIISiYsE?NO3U"?kXDDe)fBi#oP>"%914,lP!G.@2>@@3ReMkcuCbl[1U$V&I%7jh,m[CYa!Z3=g]Plf<W-B]E*ZIX-Lg>G<9'V(?iNt-8B$>C>A&;Cr2'TJaoiM'_'6[:$;kGlWQpV\ks<^DfoH"BEH#th,nWU]<ZMlnVQbC<VWsXdWYR9/a=983q`%WKgIkZ]&9s(6,3.5=A!@?htQCNcWpV9(@bncbna5-f2=RV=t4<e.<NoL'.Z]_?:S'!l:9qC.D*,Z#FVmNU:QV-.^sm9^.X.n@ZN?h&:;]d(g'=WU_Jmk?!$/SMfA#a"to\U$iW$O"(UfZLq\,0a"XM(ZL%D6MrJ6n4!5DU:PKbD"h?k@n:Yk"&*Mh-!ck+o#(%d2K(@3%iKD2@:g%mR]@iE@(?;YjK8m$q>U\N_U+m:Ek$](\Q<&AI[fUJr%Rlbn+hUlp@4fI<J]ur0dk9Pih]L&*hL#M(S"/a^VJbt'G?E?\N"G<^]>g`nD^XBnEsX!$@<no1JB"\U)Qg)R*Wi$T<&IN8DsDAP#Q6thN^7BFF.(4<Z9ch^kob08%`_erpKJomc3%jUM_2(tY-X,-6XkeWOHWf_\[cLdIf/RO"/i2F]=Gd`6UE[9-\IfYYgC6&:BY;7mB132PI2s>?02f`+G`%9pF&/gY7PrN$<XUK;Pak\*rSBW)MZe>FGW7ETYn+<$hV=eB.#%nN><7bE[u;M/?S91jQ=DA"V@`Z5i*\IeI(Nekr4'dS#sL_&](S#'MX(m%0rW#ROdS@e"bMYr"jEsJ%j<MLli_&,BDA@BTXVR9Eij=f6(H/]`qrSHqhh/E9Jk#JtCm^!-Z%upaYC&@piiVL0S0][MW8.Ve48T]fu1WN=M;r@jU-XOoU_XKdqr*OCPHDg\\g?MuNlH>Il?~>endstream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .866667 .894118 RG
+.5 w
+n 53.85827 42.51969 m 541.4173 42.51969 l S
+BT /F1 7.5 Tf 9 TL ET
+.380392 .443137 .505882 rg
+BT 1 0 0 1 53.85827 28.34646 Tm (CSE321 - Assignment 2 | Hany Ayman Mahmoud | 23010940) Tj T* ET
+BT 1 0 0 1 517.6498 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 59.85827 767.5354 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Main flow and archive format) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 742.5354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Compression flow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 562.3354 cm
+q
+.090196 .196078 .301961 rg
+n 0 175.2 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 158 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 140 487.5591 -28 re f*
+1 1 1 rg
+n 0 112 487.5591 -28 re f*
+.956863 .964706 .972549 rg
+n 0 84 487.5591 -28 re f*
+1 1 1 rg
+n 0 56 487.5591 -28 re f*
+.956863 .964706 .972549 rg
+n 0 28 487.5591 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 162 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 162 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (What happens) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 144 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 144 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10 TL /F1 7.8 Tf .14902 .203922 .258824 rg (Main receives c, the input path, and n. It derives .) Tj (.) Tj (.hc beside the source file.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 121 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 116 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (FrequencyCounter reads the file in n-aligned blocks. It counts each complete group and records inputSize mod n as the raw) Tj T* (suffix length.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 93 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 88 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (HuffTree places all observed symbols in a min-priority queue and repeatedly merges the two smallest frequencies. An iterative) Tj T* (traversal records leaf depths \(code lengths\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 65 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 60 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (CanonicalCode orders by code length, then symbol bytes, and assigns the canonical bit patterns. The archive dictionary stores) Tj T* (enough information to reconstruct those patterns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 37 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 32 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (FileHeader writes metadata and chooses literal or prefix-compressed dictionary storage, whichever is smaller. BitWriter then) Tj T* (encodes the complete groups in a second input pass.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 9 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (The final partial output byte is padded with zero bits. The compressor verifies the source size remained stable and atomically) Tj T* (publishes the completed archive.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 175.2 m 487.5591 175.2 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 175.2 l S
+n 487.5591 0 m 487.5591 175.2 l S
+n 0 158 m 487.5591 158 l S
+n 0 140 m 487.5591 140 l S
+n 0 112 m 487.5591 112 l S
+n 0 84 m 487.5591 84 l S
+n 0 56 m 487.5591 56 l S
+n 0 28 m 487.5591 28 l S
+n 39.68504 0 m 39.68504 175.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 539.3354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Decompression flow) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 427.1354 cm
+q
+.090196 .196078 .301961 rg
+n 0 107.2 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 90 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 72 487.5591 -18 re f*
+1 1 1 rg
+n 0 54 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 36 487.5591 -18 re f*
+1 1 1 rg
+n 0 18 487.5591 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 94 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Step) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 94 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (What happens) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 76 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10 TL /F1 7.8 Tf .14902 .203922 .258824 rg (Main receives d and the .hc path. It derives extracted. in the same directory.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 58 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (FileHeader reads the format version, n, original size, suffix bytes, code-length counts, and dictionary representation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 40 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (The decompressor reconstructs canonical codewords and builds a binary decode trie.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 22 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (It decodes exactly \(originalSize - tailLength\) / n symbols, writes each n-byte group, then appends the literal suffix.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 44.68504 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (The output is written to a temporary file and moved into place after successful decoding.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 107.2 m 487.5591 107.2 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 107.2 l S
+n 487.5591 0 m 487.5591 107.2 l S
+n 0 90 m 487.5591 90 l S
+n 0 72 m 487.5591 72 l S
+n 0 54 m 487.5591 54 l S
+n 0 36 m 487.5591 36 l S
+n 0 18 m 487.5591 18 l S
+n 39.68504 0 m 39.68504 107.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 404.1354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (HUF2 archive layout) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 346.1354 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (Conceptually: magic/version | mode | n | original byte count | raw suffix | maximum code length | count per code length |) Tj T* (dictionary encoding flag | symbol dictionary | Huffman bit payload. The prefix dictionary resets its previous-symbol) Tj T* (reference for each code length. It records a common-prefix length in unary form, then the remaining literal bytes. Zero) Tj T* (padding aligns the dictionary to a byte boundary. HUF1 archives remain readable; newly written archives use HUF2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 323.1354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Complexity and resource profile) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 265.1354 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (For N input bytes and K distinct n-byte symbols, frequency counting is O\(N\). Huffman construction and canonical) Tj T* (ordering are O\(K log K\); encoding is O\(N\) group lookups plus output bits. Decoding is linear in encoded bits and) Tj T* -0.037644 Tw (decoded symbols. The arrays for n=1 and n=2 have fixed memory cost. Map-backed counters, symbol lists, code maps,) Tj T* 0 Tw (and decode trees scale with K; at large n, K and object overhead can dominate.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 238.1354 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 13.2 Tm /F1 7.8 Tf 10.5 TL (The suffix is currently retained in the header and capped at 16 MiB. Small inputs below 1 MiB still work for arbitrary n because their entire) Tj T* (suffix remains below that cap; large-input n values need a suitably small remainder.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 56 re
+f*
+0.835294 0.866667 0.894118 RG
+0.5 w
+n
+53.85827 42.51969 m
+541.4173 42.51969 l
+S
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.380392 0.443137 0.505882 rg
+BT
+1 0 0 1 53.85827 28.34646 Tm
+(CSE321 \055 Assignment 2 \174 Hany Ayman Mahmoud \174 23010940) Tj
+T*
+ET
+BT
+1 0 0 1 517.6498 28.34646 Tm
+(Page 5) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+21 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+22 0 obj
+<<
+/Contents 23 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 13 0 R
+/F1-0 24 0 R
+/F2 15 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+23 0 obj
+<<
+/Length 14917
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .866667 .894118 RG
+.5 w
+n 53.85827 42.51969 m 541.4173 42.51969 l S
+BT /F1 7.5 Tf 9 TL ET
+.380392 .443137 .505882 rg
+BT 1 0 0 1 53.85827 28.34646 Tm (CSE321 - Assignment 2 | Hany Ayman Mahmoud | 23010940) Tj T* ET
+BT 1 0 0 1 517.6498 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 59.85827 767.5354 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (File 1 - Extracted genetic sequence) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 745.5354 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf .14902 .203922 .258824 rg (Input: gbbct10_old.seq | Original size: ) Tj /F2 9 Tf (496,612,972 bytes) Tj /F1 9 Tf ( | Ratio = archive / original x 100.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 550.3354 cm
+q
+.090196 .196078 .301961 rg
+n 0 189.2 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 172 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 154.8 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 137.6 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 120.4 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 103.2 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 86 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 68.8 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 51.6 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 34.4 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 17.2 425.1969 -17.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Archive bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Ratio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Compress \(s\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Decompress \(s\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Total \(s\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (251,609,372) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (50.67%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (2.285) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (10.326) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (12.611) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (208,464,566) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (41.98%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (1.929) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (6.807) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (8.736) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (186,550,006) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (37.56%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (4.964) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (8.741) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (13.705) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (174,163,145) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (35.07%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (5.610) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (12.430) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (18.040) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (170,394,567) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (34.31%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (16.547) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (18.735) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (35.282) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (175,032,609) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (35.25%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (42.273) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (36.940) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (79.213) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (176,455,460) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (35.53%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (52.026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (28.283) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (80.309) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (177,172,508) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (35.68%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (59.006) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (37.660) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (96.666) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (182,306,062) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (36.71%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (85.624) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (41.063) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (126.687) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (194,765,211) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (39.22%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (120.393) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (58.379) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (178.772) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 189.2 m 425.1969 189.2 l S
+n 0 0 m 425.1969 0 l S
+n 0 0 m 0 189.2 l S
+n 425.1969 0 m 425.1969 189.2 l S
+n 0 172 m 425.1969 172 l S
+n 0 154.8 m 425.1969 154.8 l S
+n 0 137.6 m 425.1969 137.6 l S
+n 0 120.4 m 425.1969 120.4 l S
+n 0 103.2 m 425.1969 103.2 l S
+n 0 86 m 425.1969 86 l S
+n 0 68.8 m 425.1969 68.8 l S
+n 0 51.6 m 425.1969 51.6 l S
+n 0 34.4 m 425.1969 34.4 l S
+n 0 17.2 m 425.1969 17.2 l S
+n 31.1811 0 m 31.1811 189.2 l S
+n 136.063 0 m 136.063 189.2 l S
+n 198.4252 0 m 198.4252 189.2 l S
+n 274.9606 0 m 274.9606 189.2 l S
+n 354.3307 0 m 354.3307 189.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 527.3354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (What changes as n grows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 265.1354 cm
+q
+.090196 .196078 .301961 rg
+n 0 257.2 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 240 487.5591 -28 re f*
+.956863 .964706 .972549 rg
+n 0 212 487.5591 -28 re f*
+1 1 1 rg
+n 0 184 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 166 487.5591 -18 re f*
+1 1 1 rg
+n 0 148 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 130 487.5591 -28 re f*
+1 1 1 rg
+n 0 102 487.5591 -28 re f*
+.956863 .964706 .972549 rg
+n 0 74 487.5591 -18 re f*
+1 1 1 rg
+n 0 56 487.5591 -28 re f*
+.956863 .964706 .972549 rg
+n 0 28 487.5591 -28 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 244 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 244 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (What the measurement shows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 221 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 216 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (251.61 MB; 50.67%. The byte alphabet has 91 observed symbols. This is the simple baseline \(12.611 s total\); n=2 is faster) Tj T* (overall.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 193 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 188 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (208.46 MB; 41.98%. The pair table captures local byte pairing and saves 43.14 MB versus n=1; it is also the lowest total time) Tj T* (\(8.736 s\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 170 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 170 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (186.55 MB; 37.56%. Group frequencies continue to reduce the archive, while hash-table/tree work raises total time to 13.705 s.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 152 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 152 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (174.16 MB; 35.07%. A further 12.39 MB is saved versus n=3; total time rises to 18.040 s.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 134 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 134 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (170.39 MB; 34.31%. Best archive for n=1..10. It saves 38.07 MB versus n=2 but takes about 4.0 times as long end-to-end.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 111 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 106 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (175.03 MB; 35.25%. First reversal: the archive is 4.64 MB larger than n=5; the packed-key map has 8.40 million distinct) Tj T* (symbols.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 83 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 78 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (176.46 MB; 35.53%. Size increases again; the counter reaches about 9.86 million distinct symbols. Compression takes 52.026) Tj T* (s.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 60 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 60 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (177.17 MB; 35.68%. The archive is larger than n=5 and total time is 96.666 s; distinct symbols remain near 9.81 million.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 37 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 32 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (182.31 MB; 36.71%. The generalized ByteGroup counter is used; compression takes 85.624 s and the archive continues to) Tj T* (grow.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 9 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (194.77 MB; 39.22%. Largest archive in this range and longest total time \(178.772 s\). Group width increases lookup/key work) Tj T* (without improving the distribution.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 257.2 m 487.5591 257.2 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 257.2 l S
+n 487.5591 0 m 487.5591 257.2 l S
+n 0 240 m 487.5591 240 l S
+n 0 212 m 487.5591 212 l S
+n 0 184 m 487.5591 184 l S
+n 0 166 m 487.5591 166 l S
+n 0 148 m 487.5591 148 l S
+n 0 130 m 487.5591 130 l S
+n 0 102 m 487.5591 102 l S
+n 0 74 m 487.5591 74 l S
+n 0 56 m 487.5591 56 l S
+n 0 28 m 487.5591 28 l S
+n 36.85039 0 m 36.85039 257.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 256.6315 cm
+Q
+q
+1 0 0 1 59.85827 198.6315 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (Interpretation: the improvement from n=1 through n=5 shows that short sequences in this dataset have useful repeated) Tj T* (patterns. Beyond n=5, symbols become more fragmented and the dictionary/tree costs increase. Prefix coding shrinks) Tj T* (dictionary storage, but it cannot recover the loss in payload efficiency or computation time. For size, choose n=5 in the) Tj T* (tested range; for the fastest total among these runs, n=2.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 56 re
+f*
+0.835294 0.866667 0.894118 RG
+0.5 w
+n
+53.85827 42.51969 m
+541.4173 42.51969 l
+S
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.380392 0.443137 0.505882 rg
+BT
+1 0 0 1 53.85827 28.34646 Tm
+(CSE321 \055 Assignment 2 \174 Hany Ayman Mahmoud \174 23010940) Tj
+T*
+ET
+BT
+1 0 0 1 517.6498 28.34646 Tm
+(Page 6) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+24 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+25 0 obj
+<<
+/Contents 26 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 13 0 R
+/F1-0 27 0 R
+/F2 15 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 14850
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .866667 .894118 RG
+.5 w
+n 53.85827 42.51969 m 541.4173 42.51969 l S
+BT /F1 7.5 Tf 9 TL ET
+.380392 .443137 .505882 rg
+BT 1 0 0 1 53.85827 28.34646 Tm (CSE321 - Assignment 2 | Hany Ayman Mahmoud | 23010940) Tj T* ET
+BT 1 0 0 1 517.6498 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 59.85827 767.5354 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (File 2 - Greedy Algorithms lecture PDF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 745.5354 cm
+q
+BT 1 0 0 1 0 4 Tm 13 TL /F1 9 Tf .14902 .203922 .258824 rg (Input: lecture PDF | Original size: ) Tj /F2 9 Tf (726,100 bytes) Tj /F1 9 Tf ( | Ratio = archive / original x 100.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 550.3354 cm
+q
+.090196 .196078 .301961 rg
+n 0 189.2 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 172 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 154.8 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 137.6 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 120.4 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 103.2 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 86 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 68.8 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 51.6 425.1969 -17.2 re f*
+1 1 1 rg
+n 0 34.4 425.1969 -17.2 re f*
+.956863 .964706 .972549 rg
+n 0 17.2 425.1969 -17.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Archive bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Ratio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Compress \(s\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Decompress \(s\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 176 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Total \(s\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (685,734) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (94.44%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.090) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.072) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 158.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.162) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (704,574) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (97.04%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.350) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.369) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 141.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.719) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (748,474) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (103.08%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.672) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.280) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 124.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.952) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (703,977) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (96.95%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.637) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.294) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 107.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.931) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (665,851) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (91.70%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.594) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.264) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 90 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.858) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (661,614) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (91.12%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.541) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.231) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 72.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.772) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (656,712) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (90.44%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.457) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.223) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 55.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.680) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (648,388) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (89.30%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.451) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.206) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 38.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.657) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (647,932) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (89.23%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.384) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.199) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.583) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36.1811 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (646,668) Tj T* ET
+Q
+Q
+q
+1 0 0 1 141.063 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (89.06%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 203.4252 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.357) Tj T* ET
+Q
+Q
+q
+1 0 0 1 279.9606 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.181) Tj T* ET
+Q
+Q
+q
+1 0 0 1 359.3307 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.538) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 189.2 m 425.1969 189.2 l S
+n 0 0 m 425.1969 0 l S
+n 0 0 m 0 189.2 l S
+n 425.1969 0 m 425.1969 189.2 l S
+n 0 172 m 425.1969 172 l S
+n 0 154.8 m 425.1969 154.8 l S
+n 0 137.6 m 425.1969 137.6 l S
+n 0 120.4 m 425.1969 120.4 l S
+n 0 103.2 m 425.1969 103.2 l S
+n 0 86 m 425.1969 86 l S
+n 0 68.8 m 425.1969 68.8 l S
+n 0 51.6 m 425.1969 51.6 l S
+n 0 34.4 m 425.1969 34.4 l S
+n 0 17.2 m 425.1969 17.2 l S
+n 31.1811 0 m 31.1811 189.2 l S
+n 136.063 0 m 136.063 189.2 l S
+n 198.4252 0 m 198.4252 189.2 l S
+n 274.9606 0 m 274.9606 189.2 l S
+n 354.3307 0 m 354.3307 189.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 527.3354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (What changes as n grows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 315.1354 cm
+q
+.090196 .196078 .301961 rg
+n 0 207.2 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 190 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 172 487.5591 -18 re f*
+1 1 1 rg
+n 0 154 487.5591 -28 re f*
+.956863 .964706 .972549 rg
+n 0 126 487.5591 -18 re f*
+1 1 1 rg
+n 0 108 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 90 487.5591 -18 re f*
+1 1 1 rg
+n 0 72 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 54 487.5591 -18 re f*
+1 1 1 rg
+n 0 36 487.5591 -18 re f*
+.956863 .964706 .972549 rg
+n 0 18 487.5591 -18 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 194 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 194 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (What the measurement shows) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 176 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 176 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (685,734 B; 94.44%. Best total time \(0.162 s\) and a simple 256-slot byte counter.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 158 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 158 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (704,574 B; 97.04%. Pairs produce 63,856 distinct symbols and a larger dictionary; this is worse than n=1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 135 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 130 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 12.2 Tm /F1 7.8 Tf 10 TL (748,474 B; 103.08%. 166,590 distinct triplets create 284,805 B of prefix-coded dictionary. The header cost makes the archive) Tj T* (22,374 B larger than the source.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 112 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 112 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (703,977 B; 96.95%. Distinct groups fall to 133,534; payload savings bring the archive back below the input size.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 94 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 94 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (665,851 B; 91.70%. The best result in the assignment-required n=1..5 range.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 76 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 76 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (661,614 B; 91.12%. Continues the gradual size improvement; total time is 0.772 s.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 58 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (656,712 B; 90.44%. Dictionary cardinality falls to 80,575; archive improves with a 0.680 s total.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 40 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 40 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (648,388 B; 89.30%. More repeated starts reduce dictionary cost; total time is 0.657 s.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 22 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 22 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (647,932 B; 89.23%. Only a small size gain over n=8; total time drops to 0.583 s.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 41.85039 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2.2 Tm /F1 7.8 Tf 10 TL (646,668 B; 89.06%. Smallest archive in n=1..10, saving 39,066 B versus n=1; total time is 0.538 s.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 207.2 m 487.5591 207.2 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 207.2 l S
+n 487.5591 0 m 487.5591 207.2 l S
+n 0 190 m 487.5591 190 l S
+n 0 172 m 487.5591 172 l S
+n 0 154 m 487.5591 154 l S
+n 0 126 m 487.5591 126 l S
+n 0 108 m 487.5591 108 l S
+n 0 90 m 487.5591 90 l S
+n 0 72 m 487.5591 72 l S
+n 0 54 m 487.5591 54 l S
+n 0 36 m 487.5591 36 l S
+n 0 18 m 487.5591 18 l S
+n 36.85039 0 m 36.85039 207.2 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 306.6315 cm
+Q
+q
+1 0 0 1 59.85827 248.6315 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (Interpretation: PDF byte patterns are different from the genetic sequence, so its best tested n is larger. The n=3 case is) Tj T* (a clear example of a high-cardinality dictionary overwhelming payload savings. Even at n=10, pure Huffman stores) Tj T* (89.06% of the source size; the PDF already has limited repeated byte patterns that this symbol-frequency model can) Tj T* (exploit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 221.6315 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 13.2 Tm /F1 7.8 Tf 10.5 TL (For n=2, the literal dictionary would take 127,712 B and prefix coding stores 80,885 B. For n=3, it falls from 499,770 B literal to 284,805 B) Tj T* (prefix-coded. This metadata reduction is separate from the encoded payload and is selected only when its representation is smaller.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 56 re
+f*
+0.835294 0.866667 0.894118 RG
+0.5 w
+n
+53.85827 42.51969 m
+541.4173 42.51969 l
+S
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.380392 0.443137 0.505882 rg
+BT
+1 0 0 1 53.85827 28.34646 Tm
+(CSE321 \055 Assignment 2 \174 Hany Ayman Mahmoud \174 23010940) Tj
+T*
+ET
+BT
+1 0 0 1 517.6498 28.34646 Tm
+(Page 7) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+27 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+28 0 obj
+<<
+/Contents 29 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/Font <<
+/F1 13 0 R
+/F1-0 30 0 R
+/F2 15 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+29 0 obj
+<<
+/Length 7254
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.835294 .866667 .894118 RG
+.5 w
+n 53.85827 42.51969 m 541.4173 42.51969 l S
+BT /F1 7.5 Tf 9 TL ET
+.380392 .443137 .505882 rg
+BT 1 0 0 1 53.85827 28.34646 Tm (CSE321 - Assignment 2 | Hany Ayman Mahmoud | 23010940) Tj T* ET
+BT 1 0 0 1 517.6498 28.34646 Tm (Page 6) Tj T* ET
+Q
+q
+1 0 0 1 59.85827 767.5354 cm
+q
+.090196 .196078 .301961 rg
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (7-Zip comparison and conclusions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 719.5354 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 30 Tm /F1 9 Tf 13 TL -0.006938 Tw (7-Zip was run as a separate general-purpose compressor. The comparison uses archive size divided by source size, as) Tj T* 0 Tw (requested by the assignment. Settings were 7-Zip 26.06, 7z format, -mx=9 \(maximum compression\), and -mmt=on) Tj T* (\(multithreading\). The archive listing reported LZMA2:28 for the genetic file and LZMA2:768k for the PDF.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 609.1354 cm
+q
+.090196 .196078 .301961 rg
+n 0 104.4 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 87.2 487.5591 -26.4 re f*
+.956863 .964706 .972549 rg
+n 0 60.8 487.5591 -17.2 re f*
+1 1 1 rg
+n 0 43.6 487.5591 -26.4 re f*
+.956863 .964706 .972549 rg
+n 0 17.2 487.5591 -17.2 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 91.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Input) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75.86614 91.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Codec / n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 91.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Archive bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.315 91.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Ratio) Tj T* ET
+Q
+Q
+q
+1 0 0 1 384.8425 91.2 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 1.6 Tm /F2 7.6 Tf 9.2 TL (Time \(s\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 69.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Genetic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75.86614 69.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Huffman n=5 \(best n=1..10\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 69.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (170,394,567) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.315 69.4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (34.31%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 384.8425 64.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (16.547 compress; 18.735) Tj T* (decompress) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 47.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Genetic) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75.86614 47.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (7-Zip 26.06) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 47.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (109,741,456) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.315 47.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (22.10%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 384.8425 47.6 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (203.531 compress) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 25.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Lecture PDF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75.86614 25.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Huffman n=10 \(best n=1..10\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 25.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (646,668) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.315 25.8 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (89.06%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 384.8425 21.2 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 11.2 Tm /F1 7.2 Tf 9.2 TL (0.357 compress; 0.181) Tj T* (decompress) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (Lecture PDF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75.86614 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (7-Zip 26.06) Tj T* ET
+Q
+Q
+q
+1 0 0 1 237.4409 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (508,628) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325.315 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (70.05%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 384.8425 4 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 2 Tm /F1 7.2 Tf 9.2 TL (0.072 compress) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .866667 .894118 RG
+.35 w
+n 0 104.4 m 487.5591 104.4 l S
+n 0 0 m 487.5591 0 l S
+n 0 0 m 0 104.4 l S
+n 487.5591 0 m 487.5591 104.4 l S
+n 0 87.2 m 487.5591 87.2 l S
+n 0 60.8 m 487.5591 60.8 l S
+n 0 43.6 m 487.5591 43.6 l S
+n 0 17.2 m 487.5591 17.2 l S
+n 70.86614 0 m 70.86614 104.4 l S
+n 232.4409 0 m 232.4409 104.4 l S
+n 320.315 0 m 320.315 104.4 l S
+n 379.8425 0 m 379.8425 104.4 l S
+Q
+Q
+Q
+q
+1 0 0 1 59.85827 551.1354 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (7-Zip is smaller on both inputs: by 60,653,111 B \(12.21 percentage points\) on the genetic file versus Huffman n=5, and) Tj T* (by 138,040 B \(19.01 points\) on the PDF versus Huffman n=10. LZMA2 searches for repeated substrings using a) Tj T* (dictionary/back-reference model; Huffman assigns prefix codes based on symbol frequencies. These are different) Tj T* (models, so the 7-Zip result is a comparison, not a target the Huffman code is expected to match.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 493.1354 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 43 Tm /F1 9 Tf 13 TL (The pure Huffman payload can still be useful when the assignment specifically studies Huffman coding. n is) Tj T* (data-dependent: n=5 is the size choice for the genetic file, while n=10 is best for this PDF within the tested range.) Tj T* (Larger n is not automatically better. The genetic-file runs show increasing time and archive size after n=5; the PDF) Tj T* (improves slowly from n=5 to n=10.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 470.1354 cm
+q
+.141176 .419608 .556863 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL (Measurement notes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 399.1354 cm
+q
+.14902 .203922 .258824 rg
+BT 1 0 0 1 0 56 Tm /F1 9 Tf 13 TL (The genetic file was 496,612,972 bytes and had first been extracted from its supplied compressed form. Large genetic) Tj T* (compression runs used Java 21 with a 4 GiB heap for n=1..8 and a 6 GiB heap for n=9..10; decompression used a 6) Tj T* (GiB heap. The PDF runs were small and used the same current Huffman source. 7-Zip times are compression-only.) Tj T* (Timings are from this local machine and will vary with hardware, storage, cache state, and JVM warm-up; ratios and) Tj T* (archive byte counts are the more stable comparison.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 59.85827 361.6354 cm
+q
+.380392 .443137 .505882 rg
+BT 1 0 0 1 0 23.7 Tm /F1 7.8 Tf 10.5 TL (Implementation boundary: the program always writes Huffman-coded data, even if an archive grows \(as it does for the PDF at n=3\). The) Tj T* (HUF2 dictionary representation can reduce header size, but does not change the Huffman bit payload. The format keeps the incomplete) Tj T* (suffix in the header and currently limits that tail to 16 MiB.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 595.2756 56 re
+f*
+0.835294 0.866667 0.894118 RG
+0.5 w
+n
+53.85827 42.51969 m
+541.4173 42.51969 l
+S
+BT
+/F1-0 7.5 Tf
+9 TL
+ET
+0.380392 0.443137 0.505882 rg
+BT
+1 0 0 1 53.85827 28.34646 Tm
+(CSE321 \055 Assignment 2 \174 Hany Ayman Mahmoud \174 23010940) Tj
+T*
+ET
+BT
+1 0 0 1 517.6498 28.34646 Tm
+(Page 8) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+30 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 xref
-0 19
+0 31
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000526 00000 n 
-0000000731 00000 n 
-0000000936 00000 n 
-0000001141 00000 n 
-0000001346 00000 n 
-0000001551 00000 n 
-0000001621 00000 n 
-0000001976 00000 n 
-0000002066 00000 n 
-0000004585 00000 n 
-0000007441 00000 n 
-0000010363 00000 n 
-0000013882 00000 n 
-0000017201 00000 n 
+0000000015 00000 n 
+0000000205 00000 n 
+0000000312 00000 n 
+0000000361 00000 n 
+0000000560 00000 n 
+0000003186 00000 n 
+0000003227 00000 n 
+0000003334 00000 n 
+0000003446 00000 n 
+0000003646 00000 n 
+0000006318 00000 n 
+0000006566 00000 n 
+0000014317 00000 n 
+0000014425 00000 n 
+0000014533 00000 n 
+0000014646 00000 n 
+0000014894 00000 n 
+0000023474 00000 n 
+0000023582 00000 n 
+0000023830 00000 n 
+0000032273 00000 n 
+0000032381 00000 n 
+0000032629 00000 n 
+0000047600 00000 n 
+0000047708 00000 n 
+0000047956 00000 n 
+0000062860 00000 n 
+0000062968 00000 n 
+0000063216 00000 n 
+0000070523 00000 n 
 trailer
 <<
-/ID 
-[<0e66123f4d488babc4d1da27cacd43ba><0e66123f4d488babc4d1da27cacd43ba>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 11 0 R
-/Root 10 0 R
-/Size 19
+/Size 31
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-19839
+70631
 %%EOF
